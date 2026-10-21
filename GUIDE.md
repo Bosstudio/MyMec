@@ -17,6 +17,7 @@ through the app from the first launch to exporting a service record.
 - [Your garage](#your-garage)
 - [A vehicle's service plan](#a-vehicles-service-plan)
 - [Logging and managing a service](#logging-and-managing-a-service)
+- [Bundles](#bundles)
 - [History and PDF records](#history-and-pdf-records)
 - [Reminders](#reminders)
 - [Settings, cloud backup, and themes](#settings-cloud-backup-and-themes)
@@ -29,23 +30,32 @@ through the app from the first launch to exporting a service record.
   <img src="guide/welcome.webp" alt="The three welcome pages" width="780">
 </p>
 
-After you accept the Terms, three short pages introduce the app: what it
-does, what the colored dots mean, and how reminders work. On the last page,
-**Turn on reminders** asks for notification permission. You can skip the
-tour and replay it any time from **Settings › Replay welcome tour**.
+MyMec first asks which age group you are in: under 13, 13–17, or 18 or
+older. MyMec is for people 13 and older; under 13 cannot continue. For
+13–17, a parent or guardian reads and accepts the Terms for them. Everyone
+else accepts the Terms for themselves. There is a separate box, unticked, for
+sharing error reports.
+
+After that, three short pages introduce the app: what it does, what the
+colored dots mean, and how reminders work. On the last page, **Turn on
+reminders** asks for notification permission. You can skip the tour and
+replay it any time from **Settings › Replay welcome tour**. Cloud backup is
+offered last and stays off unless you turn it on (for 13–17, a parent or
+guardian decides).
 
 ## Add a vehicle
 
 <p align="center">
-  <img src="guide/add-vehicle.webp" alt="The Add tab" width="300">
+  <img src="guide/add-vehicle.webp" alt="The Add tab, before and after choosing a model" width="560">
 </p>
 
-Open the **Add** tab. Under **Vehicle type**, pick the model year, then the
-make and model from the built-in catalog (it works offline). Under
-**Details**, choose miles or kilometers and, if you like, add the trim, a
-nickname, and the VIN. Then open the vehicle and enter its current odometer
-reading with the pencil. **Edit vehicle** (the ••• menu) changes the details
-later, including how the vehicle looks: its drawing and paint.
+Open the **Add** tab. Tap **Year**, then pick the make and the model from
+the built-in catalog (it works offline): each choice opens the next. The
+drawing at the top shows the vehicle as your garage will, and **Look**
+changes its drawing and paint. Once the model is set, enter the current
+**odometer** (miles or kilometers) and, if you like, the trim (the menu
+beside it lists common ones), a nickname, and the VIN, then tap **Add to
+garage**. **Edit vehicle** (the ••• menu) changes any of it later.
 
 When you save, MyMec sets up a service plan of 16 common services with
 intervals at the sooner end of typical guidance. Differential and transfer
@@ -72,6 +82,20 @@ The card at the top counts everything that needs attention across the
 garage; tap it for the **reminder center**, which groups what is due by
 vehicle. Tap a vehicle to open it.
 
+On a big screen (a foldable phone opened up, iPhone Duo opened up, an iPad,
+or a large Android screen) the garage stays in a sidebar and the vehicle you
+tap opens beside it, so you can go from car to car in one tap; it stays on
+the same tab (Services, Bundles, or History) as you move. **Add vehicle** and
+**Trash** open there too, from the capsule at the foot of the sidebar.
+
+<p align="center">
+  <img src="guide/foldable.webp" alt="A foldable phone unfolded, and half open with the two sides meeting at the fold" width="760">
+</p>
+
+When a foldable phone or iPhone Duo is half open, the two sides meet at the
+fold: the vehicles on one side, the vehicle you picked on the other. On the
+Duo's outer display, the tabs sit in the side bar under the time.
+
 ## A vehicle's service plan
 
 <p align="center">
@@ -83,13 +107,17 @@ The top of the page shows the odometer and the miles driven each month.
 you drive from your readings, so it can tell when a service comes due between
 them.
 
-Every service is due by **date or mileage, whichever comes first**. Each row
-shows when it is due, a bar for how far along the interval you are, and the
-miles left. Services are grouped by what needs doing first: overdue, due
+A service with a mileage interval is due by **mileage**, measured against an
+odometer MyMec estimates from how much you drive, so its reminders arrive when
+the miles do. A service with only months is due by **date**, and a mileage
+service goes by its months until there are enough readings to estimate your
+driving. Each row shows when it is due, a bar for how far along the interval
+you are, and the miles left. Services are grouped by what needs doing first: overdue, due
 soon, coming up, and healthy, followed by snoozed and paused ones.
 
 The bar at the bottom logs a service or adds a **custom service** of your
-own.
+own: its name, a category, how often it repeats, and how early to remind
+you.
 
 ## Your vehicle's look
 
@@ -120,8 +148,41 @@ interval. From here you can:
 - **Pause** a service you don't want tracked, or delete it.
 
 <p align="center">
-  <img src="guide/log-service.webp" alt="Choosing which service to log" width="300">
+  <img src="guide/log-service.webp" alt="Choosing which service to log, and a new custom service" width="560">
 </p>
+
+## Bundles
+
+<p align="center">
+  <img src="guide/bundles.webp" alt="A bundle, the item browser, and adding a part" width="780">
+</p>
+
+A **bundle** groups several things you'll do or buy at once: a trip to the
+shop for an oil change, an alignment, and a tire balance; a brake job; or
+upgrades you're planning.
+
+- On the **Bundles** tab, tap **New bundle** and name it. Then add its
+  items: **search** for anything, or browse by group (Shop work, Engine,
+  Brakes, Exterior, Interior, and more) down to the exact item. Your own
+  services are listed first, and anything else can be added as you type it.
+- Give each item a price and, for parts, how many and where they're from.
+- Tap an item's icon as it moves along. Work goes from **To do** to
+  **Done**; parts go **Planned**, **Ordered**, **Arrived**, then
+  **Installed**. Each step has its own section, so you can see at a glance
+  what is still to order, what has arrived, and what is already on the
+  vehicle.
+- Forgot to tick something off? Tap the item and pick its step: the date
+  starts as today, and you can change it to the day it really happened.
+  Tap the item itself to edit, move, or remove it.
+- The tab shows what you've spent and what's still to buy or do. Bundles are
+  grouped as in progress, planned (nothing started yet), and done.
+- When the last item is done, MyMec offers to add the bundle to **History**
+  as one entry, with its items and total cost filled in. Items that are one
+  of your services (an oil change, say) count as done, so their reminders
+  start over.
+- **Use again** starts the same bundle over for the next visit, with its
+  items and prices and nothing checked off. Changed something after it went
+  to History? **Update history** brings the entry up to date.
 
 ## History and PDF records
 
@@ -140,11 +201,12 @@ it, or use **Add history** to enter older records.
 </p>
 
 Tap **Export PDF** to export what the filter shows as a service record to
-print, email, or hand over when you sell. Choose what each entry includes
-(odometer, cost, shop or DIY, notes, parts and labor) and which sections to
-add (VIN and odometer, totals by service, and the current service plan).
-**Preview** shows every page as it will print (pinch to zoom); then **Save**
-it to your files or **Share** it.
+print, email, or hand over when you sell. **Full** includes everything, and
+**No prices** leaves out what you paid. **Custom** lets you choose what each
+entry includes (odometer, cost, shop or DIY, notes, parts and labor) and
+which sections to add (VIN and odometer, totals by service, and the current
+service plan). **Preview** shows every page as it will print (pinch to
+zoom); then **Save** it to your files or **Share** it.
 
 ## Reminders
 
@@ -153,7 +215,10 @@ it to your files or **Share** it.
 </p>
 
 With notifications on, MyMec reminds you before a service is due, on the day
-it is due, and weekly while it is overdue. Reminders are scheduled on your
+it is due, and now and then while it is overdue (after a week, after three
+weeks, then monthly). Services coming due around the same time are gathered
+into one notification, so you hear from MyMec at most every other day, in the
+morning. Reminders are scheduled on your
 phone; nothing is sent to a server. Tapping one opens the vehicle it is
 about. Use **Settings › Send a test reminder** to check they come through.
 
@@ -173,9 +238,17 @@ Open **Settings** from the garage (top right):
 - **Cloud backup** (optional): keeps your garage in sync across your devices
   with a 16-digit account code. Your garage is encrypted on your phone before
   it is uploaded, so no one else can read it, and there is no email or
-  password. Keep the code safe: it cannot be recovered.
+  password. Keep the code safe: it cannot be recovered. **Devices** lists
+  the phones using the code by an anonymous name ("Amber Otter") and lets
+  you remove one. A code works on up to five phones; a new phone replaces the
+  one that synced longest ago.
 - **App lock:** require Face ID, a fingerprint, or your passcode to open the
   app.
+- **Privacy:** **Share error reports** is off until you turn it on. When it
+  is on, MyMec sends reports of errors and slow screens (the screen, your
+  phone model, and app version, never your garage data or account code) so
+  they can be fixed. Turn it off and nothing more is recorded or sent. For
+  13–17, a parent or guardian turns it on.
 - **Backup:** export your whole garage to a `.mymec` file, or restore one.
   Before a restore replaces your data, MyMec keeps a safety copy.
 
