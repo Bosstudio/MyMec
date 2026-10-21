@@ -6,7 +6,7 @@ something is due. It works fully offline with no account, no ads, and no
 tracking.
 
 <p align="center">
-  <img src="guide/hero.webp" alt="MyMec's garage, a vehicle's service plan, and its history" width="720">
+  <img src="guide/hero.webp" alt="MyMec on iPhone Duo's inner display, with a vehicle's service plan and history on Android phones either side" width="760">
 </p>
 
 New to MyMec? The **[guide](GUIDE.md)** walks through every screen.
