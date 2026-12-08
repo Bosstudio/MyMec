@@ -215,12 +215,15 @@ zoom); then **Save** it to your files or **Share** it.
 </p>
 
 With notifications on, MyMec reminds you before a service is due, on the day
-it is due, and now and then while it is overdue (after a week, after three
-weeks, then monthly). Services coming due around the same time are gathered
-into one notification, so you hear from MyMec at most every other day, in the
-morning. Reminders are scheduled on your
-phone; nothing is sent to a server. Tapping one opens the vehicle it is
-about. Use **Settings › Send a test reminder** to check they come through.
+it is due, and twice while it is overdue (after a week and after three
+weeks). Services coming due around the same time are gathered into one
+notification, so you hear from MyMec at most every other day, in the morning.
+Only the services that matter most remind you: oil changes, brakes and brake
+fluid, coolant, transmission, and the timing belt. Everything else stays on
+your service list without a notification; turn off **Settings › Important
+services only** to be reminded about every service. Reminders are scheduled
+on your phone; nothing is sent to a server. Tapping one opens the vehicle it
+is about. Use **Settings › Send a test reminder** to check they come through.
 
 ## Settings, cloud backup, and themes
 

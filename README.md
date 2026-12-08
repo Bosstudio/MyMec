@@ -25,9 +25,11 @@ New to MyMec? The **[guide](GUIDE.md)** walks through every screen.
   you drive from your odometer readings, so it can tell when a service is
   coming up between readings, and reminds you by that estimate.
 - **Reminders.** A heads-up before a service is due, a note on the day, and
-  a few follow-ups while it is overdue that space out over time. Services
-  coming due together share one notification, and you never get more than
-  one every other day. Snooze a reminder, or skip a cycle you do not need.
+  two follow-ups while it is overdue. By default only the services that
+  matter most remind you (oil, brakes, coolant, transmission, timing belt);
+  turn that off to hear about everything. Services coming due together
+  share one notification, and you never get more than one every other day.
+  Snooze a reminder, or skip a cycle you do not need.
 - **Service history.** Log work as you do it or add older records: date,
   mileage, cost, shop or DIY, parts, labor, and notes. History is grouped by
   year, with totals and a 12-month activity view, and filters by service and
